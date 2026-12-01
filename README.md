@@ -41,7 +41,6 @@ This repository documents my commitment to solving **at least one DSA problem ev
 * Greedy Algorithms
 * Bit Manipulation
 * Tries
-* Segment Trees
 * And many more...
 
 ---
